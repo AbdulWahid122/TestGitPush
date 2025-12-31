@@ -22,6 +22,8 @@ d={
     'surname':'shaikh'
 }
 
+'just a changes to see if github'
+
 db1=client['mangotest']
 
 coll=db1['test']
